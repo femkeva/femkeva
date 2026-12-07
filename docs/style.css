@@ -18,7 +18,7 @@
 
   /* The shape of the edge between two blocks.
      Choose one: rand-penseel, rand-papier, rand-golf, rand-lagen */
-  --rand-vorm: url(svg/rand-penseel.svg);
+  --rand-vorm: url(svg/rand-lagen.svg);
 }
 
 /* ---------- 2. FONTS ----------
