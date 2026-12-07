@@ -23,9 +23,9 @@ jobs:
       - name: Check every asset in index.html is known
         run: |
           missing=0
-          for f in $(grep -o 'assets/[^"]*' site/index.html | sed 's#assets/##' | sort -u); do
-            if [ ! -s "site/assets/$f" ] && ! grep -q "^$f " scripts/assets.txt; then
-              echo "::error::site/assets/$f is not in the repo or scripts/assets.txt"; missing=1
+          for f in $(grep -o 'assets/[^"]*' docs/index.html | sed 's#assets/##' | sort -u); do
+            if [ ! -s "docs/assets/$f" ] && ! grep -q "^$f " scripts/assets.txt; then
+              echo "::error::docs/assets/$f is not in the repo or scripts/assets.txt"; missing=1
             fi
           done
           exit $missing
@@ -37,7 +37,7 @@ jobs:
 
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: site
+          path: docs
 
   deploy:
     needs: build
