@@ -1,7 +1,0 @@
-<!-- Two light brush lines. Change fill="#f9f8f4" to change the colour. -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 140" preserveAspectRatio="none">
-  <g fill="#f9f8f4">
-    <path d="M0 38 C300 26 700 24 1050 32 C1200 35 1320 40 1400 44 L1400 52 C1310 49 1190 45 1040 42 C700 36 300 38 0 50 Z"/>
-    <path d="M0 96 C320 86 720 84 1060 92 C1210 95 1330 99 1400 103 L1400 110 C1320 108 1200 104 1050 102 C720 96 320 99 0 107 Z"/>
-  </g>
-</svg>

@@ -10,20 +10,23 @@
 </head>
 <body>
 
-<!-- ===== MENU ===== -->
-<nav class="menu">
-  <a href="index.html">Homepagina</a>
-  <a href="artikelen.html">Artikelen</a>
-  <a href="video-fotografie.html" class="hier">Video &amp; Fotografie</a>
-  <a href="cv.html">CV</a>
-</nav>
+<!-- ===== TOP: your name on the left, the links on the right ===== -->
+<header class="kop">
+  <a class="logo" href="index.html">Femke van Aar</a>
+  <nav class="menu">
+    <a href="index.html">Homepagina</a>
+    <a href="artikelen.html">Artikelen</a>
+    <a href="video-fotografie.html" class="hier">Video &amp; Fotografie</a>
+    <a href="cv.html">CV</a>
+  </nav>
+</header>
 
 <main>
   <!-- ===== TITLE ===== -->
-  <section class="band paginakop">
-    <img class="streep kop-streep" src="svg/streep-breed.svg" alt="">
+  <section class="band licht paginakop">
     <h1 class="schrift">Video &amp; fotografie</h1>
   </section>
+  <div class="rand van-licht naar-wit"></div>
 
   <!-- ===== 3 PHONE VIDEOS ===== -->
   <section class="band">
@@ -45,8 +48,8 @@
   </section>
 
   <!-- ===== LARGE VIDEO ===== -->
-  <section class="band videoreportage">
-    <img class="papier" src="svg/papier.svg" alt="">
+  <div class="rand van-wit naar-licht"></div>
+  <section class="band licht videoreportage">
     <h2 class="ondertitel">Videoreportage<br>‘Dagje mee met de Tilburgse afvalhelden’</h2>
     <div class="laptop">
       <div class="scherm"><video controls preload="none" src="fotos/video-afvalhelden.mp4" poster="fotos/video-afvalhelden.jpg"></video></div>
@@ -54,10 +57,10 @@
     </div>
   </section>
 
+  <div class="rand van-licht naar-wit"></div>
+
   <!-- ===== PHOTOS ===== -->
-  <img class="streep papiertjes" src="svg/papiertjes.svg" alt="">
   <section class="band fotokop">
-    <img class="streep" src="svg/streep-breed.svg" alt="">
     <h2 class="schrift">Fotografie</h2>
   </section>
   <section class="band">
@@ -74,6 +77,7 @@
       <img src="fotos/foto-9.jpg" alt="Foto door Femke van Aar">
     </div>
   </section>
+  <div class="rand van-wit naar-zwart"></div>
 </main>
 
 <!-- ===== FOOTER: change your contact details here ===== -->

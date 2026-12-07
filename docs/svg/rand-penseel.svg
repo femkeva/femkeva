@@ -1,0 +1,7 @@
+<!-- Edge 1: brush stroke. The filled part gets the colour of the next block. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 90" preserveAspectRatio="none">
+  <path d="M0 52 C40 44 90 50 150 42 C230 32 300 46 380 40 C470 33 540 47 640 39 C740 31 820 45 920 38 C1010 32 1090 44 1180 37 C1270 30 1350 42 1440 36 L1440 90 L0 90 Z"/>
+  <path d="M60 30 C300 22 600 24 900 20 L900 23 C600 28 300 27 60 34 Z" opacity=".55"/>
+  <path d="M520 14 C760 9 1000 10 1300 12 L1300 15 C1000 14 760 13 520 18 Z" opacity=".35"/>
+  <path d="M0 38 C150 34 260 36 420 31 L420 34 C260 39 150 39 0 42 Z" opacity=".45"/>
+</svg>
