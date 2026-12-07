@@ -1,0 +1,7 @@
+<!-- One wide light brush stroke. Change fill="#f9f8f4" to change the colour. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 300" preserveAspectRatio="none">
+  <path fill="#f9f8f4" d="M0 92 C60 70 140 84 220 66 C330 44 420 72 540 58 C660 44 760 70 880 54 C1000 40 1100 66 1220 52 C1300 44 1360 56 1400 50
+    L1400 236 C1350 246 1290 232 1210 248 C1100 268 990 240 870 256 C760 270 650 244 530 258 C420 272 320 246 210 262 C130 274 60 252 0 262 Z"/>
+  <path fill="#f9f8f4" opacity=".6" d="M30 46 C300 34 700 30 1100 36 L1100 42 C700 38 300 42 30 52 Z"/>
+  <path fill="#f9f8f4" opacity=".6" d="M260 280 C600 272 900 270 1300 276 L1300 282 C900 278 600 280 260 286 Z"/>
+</svg>

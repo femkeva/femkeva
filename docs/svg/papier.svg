@@ -1,0 +1,5 @@
+<!-- A light piece of torn paper. Change fill="#f9f8f4" to change the colour. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 600" preserveAspectRatio="none">
+  <path fill="#f9f8f4" d="M0 60 L60 48 L130 62 L210 40 L300 58 L380 44 L470 64 L560 42 L650 60 L740 46 L830 66 L920 44 L1010 60 L1100 40 L1190 62 L1280 46 L1400 58
+    L1400 540 L1320 556 L1230 538 L1140 560 L1050 542 L960 562 L870 540 L780 558 L690 536 L600 556 L510 540 L420 560 L330 538 L240 558 L150 540 L60 556 L0 544 Z"/>
+</svg>

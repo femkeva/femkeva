@@ -20,12 +20,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Check every asset in index.html is known
+      - name: Check every photo and video on the pages is known
         run: |
           missing=0
-          for f in $(grep -o 'assets/[^"]*' docs/index.html | sed 's#assets/##' | sort -u); do
-            if [ ! -s "docs/assets/$f" ] && ! grep -q "^$f " scripts/assets.txt; then
-              echo "::error::docs/assets/$f is not in the repo or scripts/assets.txt"; missing=1
+          for f in $(cat docs/*.html | grep -o 'fotos/[^"]*' | sort -u); do
+            if [ ! -s "docs/$f" ] && ! grep -q "^$f " scripts/assets.txt; then
+              echo "::error::docs/$f is missing"; missing=1
             fi
           done
           exit $missing
