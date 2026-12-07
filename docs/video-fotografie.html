@@ -24,7 +24,7 @@
 <main>
   <!-- ===== TITLE ===== -->
   <section class="band licht paginakop">
-    <h1 class="schrift">Video &amp; fotografie</h1>
+    <h1 class="schrift" data-anim="schrijven">Video &amp; fotografie</h1>
   </section>
   <div class="rand van-licht naar-wit"></div>
 
@@ -32,15 +32,15 @@
   <section class="band">
     <h2 class="ondertitel">Social media reportages</h2>
     <div class="telefoons">
-      <figure>
+      <figure data-anim="stuiter" style="--i:0">
         <div class="telefoon"><video controls playsinline preload="none" src="fotos/video-shrekconcert.mp4" poster="fotos/video-shrekconcert.jpg"></video></div>
         <figcaption class="label">Shrekconcert</figcaption>
       </figure>
-      <figure class="boven">
+      <figure class="boven" data-anim="stuiter" style="--i:1">
         <div class="telefoon"><video controls playsinline preload="none" src="fotos/video-teletubbiepark.mp4" poster="fotos/video-teletubbiepark.jpg"></video></div>
         <figcaption class="label">Teletubbiepark</figcaption>
       </figure>
-      <figure>
+      <figure data-anim="stuiter" style="--i:2">
         <div class="telefoon"><video controls playsinline preload="none" src="fotos/video-fantasynight.mp4" poster="fotos/video-fantasynight.jpg"></video></div>
         <figcaption class="label">Fantasynight</figcaption>
       </figure>
@@ -61,20 +61,20 @@
 
   <!-- ===== PHOTOS ===== -->
   <section class="band fotokop">
-    <h2 class="schrift">Fotografie</h2>
+    <h2 class="schrift" data-anim="schrijven">Fotografie</h2>
   </section>
   <section class="band">
     <!-- To add a photo: put it in the "fotos" folder and copy one <img> line. -->
     <div class="fotos">
-      <img src="fotos/foto-1.jpg" alt="Foto door Femke van Aar">
-      <img src="fotos/foto-2.jpg" alt="Foto door Femke van Aar">
-      <img src="fotos/foto-3.jpg" alt="Foto door Femke van Aar">
-      <img src="fotos/foto-4.jpg" alt="Foto door Femke van Aar">
-      <img src="fotos/foto-5.jpg" alt="Foto door Femke van Aar">
-      <img src="fotos/foto-6.jpg" alt="Foto door Femke van Aar">
-      <img src="fotos/foto-7.jpg" alt="Foto door Femke van Aar">
-      <img src="fotos/foto-8.jpg" alt="Foto door Femke van Aar">
-      <img src="fotos/foto-9.jpg" alt="Foto door Femke van Aar">
+      <img data-anim="stuiter" style="--i:0" src="fotos/foto-1.jpg" alt="Foto door Femke van Aar">
+      <img data-anim="stuiter" style="--i:1" src="fotos/foto-2.jpg" alt="Foto door Femke van Aar">
+      <img data-anim="stuiter" style="--i:2" src="fotos/foto-3.jpg" alt="Foto door Femke van Aar">
+      <img data-anim="stuiter" style="--i:0" src="fotos/foto-4.jpg" alt="Foto door Femke van Aar">
+      <img data-anim="stuiter" style="--i:1" src="fotos/foto-5.jpg" alt="Foto door Femke van Aar">
+      <img data-anim="stuiter" style="--i:2" src="fotos/foto-6.jpg" alt="Foto door Femke van Aar">
+      <img data-anim="stuiter" style="--i:0" src="fotos/foto-7.jpg" alt="Foto door Femke van Aar">
+      <img data-anim="stuiter" style="--i:1" src="fotos/foto-8.jpg" alt="Foto door Femke van Aar">
+      <img data-anim="stuiter" style="--i:2" src="fotos/foto-9.jpg" alt="Foto door Femke van Aar">
     </div>
   </section>
   <div class="rand van-wit naar-zwart"></div>
@@ -82,7 +82,7 @@
 
 <!-- ===== FOOTER: change your contact details here ===== -->
 <footer class="footer band">
-  <div class="blok">
+  <div class="blok" data-anim="stuiter">
     <h2>Contactinformatie:</h2>
     <p><img src="svg/telefoon.svg" alt=""> <a href="tel:+31628533110">+31 6 28 53 31 10</a></p>
     <p><img src="svg/mail.svg" alt=""> <a href="mailto:femkevanaar25@gmail.com">femkevanaar25@gmail.com</a></p>
@@ -92,5 +92,6 @@
 </footer>
 
 <script src="js/canva-terugval.js"></script>
+<script src="js/animaties.js"></script>
 </body>
 </html>

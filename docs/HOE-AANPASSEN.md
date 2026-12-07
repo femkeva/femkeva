@@ -75,3 +75,23 @@ Do not panic. GitHub keeps all old versions.
 2. Click **History**.
 3. Find the last good version. Copy its text back.
 Or ask Kieran for help.
+
+## Make something move in
+
+Things on the website can move in when you scroll to them.
+
+1. Find the start of the part. Example: `<figure>` or `<img`.
+2. Add `data-anim="stuiter"` after the first word.
+   Example: `<figure data-anim="stuiter">`
+3. Click **Commit changes**.
+
+You can use these names:
+
+| Name | What it does |
+|---|---|
+| `stuiter` | Jumps up from below |
+| `neerleggen` | Falls on the page, like paper |
+| `schrijven` | Writes itself (use only on the big script text) |
+| `markeer` | Puts a green line under the words |
+
+To stop the movement, remove `data-anim="..."`.

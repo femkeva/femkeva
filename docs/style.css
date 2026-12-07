@@ -159,3 +159,52 @@ a { color: inherit; }
   .kop { justify-content: center; }
   .menu { justify-content: center; gap: 4px 18px; font-size: 16px; }
 }
+
+/* =========================================================
+   11. SCROLL ANIMATIONS
+   Give an element data-anim="name". It moves in when it comes on the screen.
+   Names: schrijven, stuiter, markeer, neerleggen, tekenen
+   (The edges between blocks slide in by themselves.)
+   style="--i:2" makes it wait a bit longer. Use 0, 1, 2, 3 ...
+   ========================================================= */
+[data-anim] { transition: transform .9s cubic-bezier(.2,1.4,.4,1), opacity .6s ease, clip-path 1.6s ease;
+  transition-delay: calc(var(--i, 0) * 110ms); }
+
+/* schrijven: the script text is written from left to right */
+[data-anim="schrijven"] { clip-path: inset(0 100% 0 0); }
+[data-anim="schrijven"].in-beeld { clip-path: inset(0 -10% 0 0); }
+
+/* stuiter: jumps up from below */
+[data-anim="stuiter"] { opacity: 0; transform: translateY(80px) scale(.85); }
+[data-anim="stuiter"].in-beeld { opacity: 1; transform: none; }
+
+/* markeer: a green line goes under the words */
+[data-anim="markeer"] { background: linear-gradient(var(--salie), var(--salie)) 0 88% / 0% 40% no-repeat;
+  transition: background-size 1s ease .3s; }
+[data-anim="markeer"].in-beeld { background-size: 100% 40%; }
+
+/* neerleggen: a card falls on the page and turns straight */
+[data-anim="neerleggen"] { opacity: 0; transform: translateY(-60px) rotate(var(--draai, -5deg)) scale(1.05); }
+[data-anim="neerleggen"].in-beeld { opacity: 1; transform: none; }
+
+/* tekenen: the CV line draws itself, then the dots pop */
+.tijdlijn[data-anim] { border-left-color: transparent; position: relative; transition: none; }
+.tijdlijn[data-anim]::after { content: ""; position: absolute; left: -1px; top: 0; bottom: 0; width: 1px; background: var(--groen);
+  transform: scaleY(0); transform-origin: top; transition: transform 1.4s ease; }
+.tijdlijn[data-anim].in-beeld::after { transform: none; }
+.tijdlijn[data-anim] .stap::before { transform: scale(0); transition: transform .5s cubic-bezier(.2,1.6,.4,1); z-index: 1; }
+.tijdlijn[data-anim].in-beeld .stap::before { transform: scale(1); }
+.tijdlijn[data-anim].in-beeld .stap:nth-child(1)::before { transition-delay: .2s; }
+.tijdlijn[data-anim].in-beeld .stap:nth-child(2)::before { transition-delay: .7s; }
+.tijdlijn[data-anim].in-beeld .stap:nth-child(3)::before { transition-delay: 1.2s; }
+
+/* schuif: the edges between blocks slide in from the side */
+.rand[data-anim] { overflow: hidden; transition: none; }
+.rand[data-anim]::after { transform: translateX(-100%); transition: transform 1.2s cubic-bezier(.2,.9,.3,1); }
+.rand[data-anim].in-beeld::after { transform: none; }
+
+/* No movement for people who turned it off on their computer */
+@media (prefers-reduced-motion: reduce) {
+  [data-anim], [data-anim]::after, [data-anim] .stap::before { transition: none !important; opacity: 1 !important;
+    transform: none !important; clip-path: none !important; background-size: 100% 40% !important; }
+}
